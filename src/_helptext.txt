@@ -1,0 +1,10 @@
+USAGE: /:bucket_name/*prefix?b2str=[key_id];[key_secret]&by=name&order=asc&auth_duration=3600
+
+bucket_name     : Bucket name
+prefix          : Path prefix
+b2str           :
+  key_id        : Application key id
+  key_secret    : Application key secret (plus symbol '+' will be handled automatically)
+by              : Sort by       : [name, size]
+order           : Sort order    : [asc, desc]
+auth_duration   : How long download token should last
